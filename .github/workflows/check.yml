@@ -1,0 +1,19 @@
+name: check
+on: [push, pull_request]
+jobs:
+  wiki-and-skill:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Wiki lint (fails on errors, prints the research backlog)
+        run: python3 skills/revops-complete-audit/scripts/wiki_graph.py check
+      - name: Audit kit is up to date
+        run: python3 skills/revops-complete-audit/scripts/build_audit_kit.py --check
+      - name: Tests
+        run: python3 -m unittest discover -s skills/revops-complete-audit/scripts
