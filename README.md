@@ -1,5 +1,11 @@
 # RevOps wiki and complete audit
 
+> **This repository has moved.** The RevOps wiki and the `revops-complete-audit` skill now live in
+> [davidc-revops](https://github.com/davidcelekli/davidc-revops), next to the skills the audit runs, at
+> [`skills/revops-complete-audit/`](https://github.com/davidcelekli/davidc-revops/tree/main/skills/revops-complete-audit).
+> Read the wiki on the web at [davidcelekli.com/wiki](https://davidcelekli.com/wiki/). This copy is archived and
+> no longer updated.
+
 A sourced RevOps knowledge wiki and an agent skill that audits a whole revenue engine with it, from
 first touch to renewal. Built on hands-on operating experience from Series B startups to public tech
 companies, and checked against independent research.
