@@ -64,8 +64,10 @@ What's inside:
   Layer 0 and 1 pages and every Summary carry no `[^unsourced]` claims.
 - A fact-check of 159 benchmark rows against the original filings and reports found 9 errors,
   all corrected.
-- The pages were drafted with AI agents and are marked `status: draft` until the maintainer
-  reviews them. Treat benchmarks as ranges to test, not targets.
+- The pages were drafted with AI agents and accepted as `stable` by the maintainer on 11 December
+  2026, after the lint checks, the sampled fact-check above and an independent unsourced-claim
+  check. Not every page has had a line-by-line human read: treat benchmarks as ranges to test, not
+  targets, and report errors as issues.
 
 ## Use it
 
